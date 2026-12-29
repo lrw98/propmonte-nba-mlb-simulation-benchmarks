@@ -1,0 +1,58 @@
+[
+  {
+    "slate_date_et": "2026-12-27",
+    "settled_active_players": 219,
+    "high_conviction_hits": 107,
+    "high_conviction_total": 164,
+    "high_conviction_accuracy": "65.2%",
+    "dnp_voids": 16
+  },
+  {
+    "slate_date_et": "2026-12-26",
+    "settled_active_players": 152,
+    "high_conviction_hits": 76,
+    "high_conviction_total": 109,
+    "high_conviction_accuracy": "69.7%",
+    "dnp_voids": 18
+  },
+  {
+    "slate_date_et": "2026-12-25",
+    "settled_active_players": 37,
+    "high_conviction_hits": 19,
+    "high_conviction_total": 28,
+    "high_conviction_accuracy": "67.9%",
+    "dnp_voids": 3
+  },
+  {
+    "slate_date_et": "2026-12-23",
+    "settled_active_players": 266,
+    "high_conviction_hits": 132,
+    "high_conviction_total": 198,
+    "high_conviction_accuracy": "66.7%",
+    "dnp_voids": 9
+  },
+  {
+    "slate_date_et": "2026-12-22",
+    "settled_active_players": 51,
+    "high_conviction_hits": 20,
+    "high_conviction_total": 37,
+    "high_conviction_accuracy": "54.0%",
+    "dnp_voids": 2
+  },
+  {
+    "slate_date_et": "2026-12-21",
+    "settled_active_players": 174,
+    "high_conviction_hits": 93,
+    "high_conviction_total": 129,
+    "high_conviction_accuracy": "72.1%",
+    "dnp_voids": 6
+  },
+  {
+    "slate_date_et": "2026-12-20",
+    "settled_active_players": 173,
+    "high_conviction_hits": 86,
+    "high_conviction_total": 120,
+    "high_conviction_accuracy": "71.7%",
+    "dnp_voids": 5
+  }
+]
