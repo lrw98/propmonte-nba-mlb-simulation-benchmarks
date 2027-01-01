@@ -37,9 +37,9 @@ Full machine-readable summary: [`data/nba_verified_recap_summary.json`](data/nba
 
 ## Sister Quantitative Sports Research Portals
 
-- **TrackQuant Global (AU / JP / FR Horse Racing)**: [https://trackquant.win](https://trackquant.win) ([Multi-Market Benchmark Hub](https://github.com/lrw98/trackquant-open-sports-benchmarks))
-- **TrackQuant UK & Ireland**: [https://trackquant.co.uk](https://trackquant.co.uk) ([60-Day OOS Calibration Sample](https://github.com/lrw98/uk-racing-oos-calibration-sample))
-- **TrackData HK (Hong Kong 10-Season Track & Draw Bias)**: [https://trackdatahk.com](https://trackdatahk.com) ([Open 10-Season Draw Bias CSV](https://github.com/lrw98/hk-racing-10season-track-draw-bias))
+- **TrackQuant Global (AU / JP / FR Horse Racing)**: [https://pacequant.com](https://pacequant.com) ([Multi-Market Benchmark Hub](https://github.com/lrw98/trackquant-open-sports-benchmarks))
+- **TrackQuant UK & Ireland**: [https://pacequant.com/uk](https://pacequant.com/uk) ([60-Day OOS Calibration Sample](https://github.com/lrw98/uk-racing-oos-calibration-sample))
+- **TrackData HK (Hong Kong 10-Season Track & Draw Bias)**: [https://pacequant.com/hk](https://pacequant.com/hk) ([Open 10-Season Draw Bias CSV](https://github.com/lrw98/hk-racing-10season-track-draw-bias))
 
 ## Statutory Notice & Non-Affiliation (United States)
 
